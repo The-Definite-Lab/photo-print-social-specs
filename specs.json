@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "source": "https://pix.thedefinite.one",
+  "printSizesInches": [
+    { "label": "5x7", "widthIn": 5, "heightIn": 7, "ratio": "5:7", "px300": [1500, 2100], "px200": [1000, 1400], "px150": [750, 1050] },
+    { "label": "8x10", "widthIn": 8, "heightIn": 10, "ratio": "4:5", "px300": [2400, 3000], "px200": [1600, 2000], "px150": [1200, 1500] },
+    { "label": "11x14", "widthIn": 11, "heightIn": 14, "ratio": "11:14", "px300": [3300, 4200], "px200": [2200, 2800], "px150": [1650, 2100] },
+    { "label": "16x20", "widthIn": 16, "heightIn": 20, "ratio": "4:5", "px300": [4800, 6000], "px200": [3200, 4000], "px150": [2400, 3000] },
+    { "label": "18x24", "widthIn": 18, "heightIn": 24, "ratio": "3:4", "px300": [5400, 7200], "px200": [3600, 4800], "px150": [2700, 3600] },
+    { "label": "24x36", "widthIn": 24, "heightIn": 36, "ratio": "2:3", "px300": [7200, 10800], "px200": [4800, 7200], "px150": [3600, 5400] }
+  ],
+  "passportStandards": [
+    { "name": "EU / UK / India", "sizeMm": [35, 45], "px300": [413, 531], "fits4x6": 8, "fitsA4": 30 },
+    { "name": "US Passport", "sizeIn": [2, 2], "sizeMm": [51, 51], "px300": [600, 600], "fits4x6": 6, "fitsA4": 20 }
+  ],
+  "socialPresets": [
+    { "platform": "Instagram Portrait", "ratio": "4:5", "widthPx": 1080, "heightPx": 1350 },
+    { "platform": "Instagram Tall Portrait", "ratio": "3:4", "widthPx": 1080, "heightPx": 1440 },
+    { "platform": "Instagram Square", "ratio": "1:1", "widthPx": 1080, "heightPx": 1080 },
+    { "platform": "Instagram Story / Reels", "ratio": "9:16", "widthPx": 1080, "heightPx": 1920 },
+    { "platform": "YouTube Thumbnail", "ratio": "16:9", "widthPx": 1280, "heightPx": 720 },
+    { "platform": "LinkedIn Banner", "ratio": "4:1", "widthPx": 1584, "heightPx": 396 },
+    { "platform": "X Post Landscape", "ratio": "16:9", "widthPx": 1200, "heightPx": 675 },
+    { "platform": "WhatsApp DP", "ratio": "1:1", "widthPx": 640, "heightPx": 640 }
+  ],
+  "exactKbTargets": [20, 50, 100, 200, 250]
+}
